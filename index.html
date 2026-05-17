@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Habibullah Mushtaq | AI Engineer Portfolio</title>
+    <meta name="description" content="Portfolio of Habibullah Mushtaq, a passionate AI Engineering student focused on building intelligent systems.">
+    
+    <!-- Tailwind CSS (CDN) -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        dark: '#0a0f1c',
+                        primary: '#f8fafc',
+                        secondary: '#94a3b8',
+                        cyan: '#06b6d4',
+                        purple: '#8b5cf6',
+                        blue: '#3b82f6'
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        display: ['Outfit', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="antialiased relative">
+    
+    <!-- Loading Screen -->
+    <div id="loader-wrapper" class="loader-wrapper">
+        <div class="loader"></div>
+    </div>
+
+    <!-- Background Elements -->
+    <div class="bg-pattern"></div>
+    <div class="bg-gradient-glow top-20 left-10"></div>
+    <div class="bg-gradient-glow bottom-40 right-20" style="background: radial-gradient(circle, rgba(6, 182, 212, 0.15) 0%, rgba(10, 15, 28, 0) 70%);"></div>
+
+    <!-- Navbar -->
+    <nav id="navbar" class="fixed w-full z-50 transition-all duration-300 py-4 bg-transparent">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+            <div class="flex justify-between items-center">
+                <a href="#" class="text-2xl font-bold font-display text-white tracking-wider hover:text-cyan transition-colors">
+                    H<span class="text-gradient">.M</span>
+                </a>
+                
+                <!-- Desktop Menu -->
+                <div class="hidden md:flex space-x-8 items-center">
+                    <a href="#about" class="text-secondary hover:text-white transition-colors text-sm font-medium">About</a>
+                    <a href="#skills" class="text-secondary hover:text-white transition-colors text-sm font-medium">Skills</a>
+                    <a href="#experience" class="text-secondary hover:text-white transition-colors text-sm font-medium">Experience</a>
+                    <a href="#education" class="text-secondary hover:text-white transition-colors text-sm font-medium">Education</a>
+                    <a href="#contact" class="px-5 py-2 rounded-full border border-cyan/50 text-cyan hover:bg-cyan/10 transition-all text-sm font-medium">Get in Touch</a>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <button id="menu-btn" class="md:hidden text-white focus:outline-none">
+                    <i class="fa-solid fa-bars text-2xl"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden glass-nav absolute top-full left-0 w-full py-4 border-t border-white/5">
+            <div class="flex flex-col space-y-4 px-6">
+                <a href="#about" class="text-secondary hover:text-white transition-colors">About</a>
+                <a href="#skills" class="text-secondary hover:text-white transition-colors">Skills</a>
+                <a href="#experience" class="text-secondary hover:text-white transition-colors">Experience</a>
+                <a href="#education" class="text-secondary hover:text-white transition-colors">Education</a>
+                <a href="#contact" class="text-cyan font-medium">Get in Touch</a>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="min-h-screen flex items-center pt-20 px-6 lg:px-8 max-w-7xl mx-auto">
+            <div class="grid lg:grid-cols-2 gap-12 items-center w-full">
+                <!-- Text Content -->
+                <div class="order-2 lg:order-1 text-left z-10">
+                    <div class="inline-block px-4 py-1.5 rounded-full glass-card mb-6 animate-hidden">
+                        <span class="text-sm font-medium bg-gradient-to-r from-cyan to-purple bg-clip-text text-transparent">Available for work</span>
+                    </div>
+                    
+                    <h1 class="text-5xl lg:text-7xl font-bold font-display leading-tight mb-4 animate-hidden delay-100">
+                        Hi, I'm <br/>
+                        <span class="text-gradient">Habibullah Mushtaq</span>
+                    </h1>
+                    
+                    <h2 class="text-xl lg:text-2xl text-secondary font-medium mb-6 animate-hidden delay-200">
+                        AI Engineer | Web Developer | Machine Learning Enthusiast
+                    </h2>
+                    
+                    <p class="text-secondary max-w-lg mb-8 leading-relaxed animate-hidden delay-300">
+                        Passionate AI Engineering student focused on building intelligent systems and real-world AI solutions. Bridging the gap between cutting-edge models and elegant user interfaces.
+                    </p>
+                    
+                    <div class="flex flex-wrap gap-4 animate-hidden delay-400">
+                        <a href="#projects" class="px-6 py-3 rounded-full bg-white text-dark font-semibold hover:bg-gray-200 transition-all shadow-[0_0_20px_rgba(255,255,255,0.3)]">
+                            View Projects
+                        </a>
+                        <a href="#" class="px-6 py-3 rounded-full border border-white/20 text-white font-medium hover:bg-white/10 transition-all flex items-center gap-2">
+                            <i class="fa-solid fa-download"></i> Download CV
+                        </a>
+                        <a href="#contact" class="px-6 py-3 rounded-full border border-cyan/50 text-cyan font-medium hover:bg-cyan/10 transition-all">
+                            Contact Me
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Image/Visuals -->
+                <div class="order-1 lg:order-2 flex justify-center lg:justify-end animate-hidden delay-200 z-10 relative">
+                    <div class="relative w-72 h-72 lg:w-96 lg:h-96">
+                        <!-- Glowing backdrop -->
+                        <div class="absolute inset-0 bg-gradient-to-tr from-cyan to-purple rounded-full blur-2xl opacity-40 animate-pulse"></div>
+                        <!-- Image Container -->
+                        <div class="relative w-full h-full rounded-full border-2 border-white/10 overflow-hidden glass-card p-2 z-10">
+                            <!-- PLEASE ENSURE profile.jpg is in the same directory! -->
+                            <img src="profile.jpg" alt="Habibullah Mushtaq" class="w-full h-full object-cover rounded-full" onerror="this.src='https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?fit=crop&w=800&q=80'">
+                        </div>
+                        
+                        <!-- Floating Badges -->
+                        <div class="absolute top-10 -left-6 glass-card px-4 py-2 rounded-xl flex items-center gap-2 text-sm font-medium z-20 animate-bounce" style="animation-duration: 3s;">
+                            <i class="fa-brands fa-python text-yellow-400 text-lg"></i> Python
+                        </div>
+                        <div class="absolute bottom-10 -right-6 glass-card px-4 py-2 rounded-xl flex items-center gap-2 text-sm font-medium z-20 animate-bounce" style="animation-duration: 4s;">
+                            <i class="fa-solid fa-brain text-purple text-lg"></i> AI Models
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="py-24 px-6 lg:px-8 relative">
+            <div class="max-w-7xl mx-auto">
+                <div class="text-center mb-16 animate-hidden">
+                    <h2 class="text-3xl md:text-5xl font-bold font-display mb-4">About <span class="text-gradient">Me</span></h2>
+                    <div class="w-20 h-1 bg-gradient-to-r from-cyan to-purple mx-auto rounded-full"></div>
+                </div>
+                
+                <div class="glass-card rounded-3xl p-8 md:p-12 animate-hidden delay-100 max-w-4xl mx-auto border-t border-white/10 relative overflow-hidden">
+                    <!-- Decorative element -->
+                    <div class="absolute top-0 right-0 w-32 h-32 bg-cyan/10 rounded-bl-full blur-xl"></div>
+                    
+                    <p class="text-lg text-secondary leading-relaxed mb-6">
+                        I am a <strong class="text-white">passionate AI Engineer</strong> and motivated learner eager to solve real-world problems using Artificial Intelligence. My journey in technology is driven by a deep fascination with Machine Learning and Intelligent Systems.
+                    </p>
+                    <p class="text-lg text-secondary leading-relaxed">
+                        I specialize in bridging data analysis, model training, and AI-based solutions with modern web development. Whether it's crafting an predictive model or building a seamless user interface, I strive for excellence, efficiency, and continuous growth.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="py-24 px-6 lg:px-8 relative bg-black/20">
+            <div class="max-w-7xl mx-auto">
+                <div class="text-center mb-16 animate-hidden">
+                    <h2 class="text-3xl md:text-5xl font-bold font-display mb-4">Technical <span class="text-gradient">Arsenal</span></h2>
+                    <div class="w-20 h-1 bg-gradient-to-r from-cyan to-purple mx-auto rounded-full"></div>
+                </div>
+
+                <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-6">
+                    <!-- Skill 1 -->
+                    <div class="glass-card rounded-2xl p-6 flex flex-col items-center justify-center gap-4 animate-hidden group">
+                        <div class="w-16 h-16 rounded-full bg-white/5 flex items-center justify-center group-hover:bg-cyan/20 transition-colors">
+                            <i class="fa-brands fa-python text-3xl text-yellow-400"></i>
+                        </div>
+                        <span class="font-medium">Python</span>
+                    </div>
+                    <!-- Skill 2 -->
+                    <div class="glass-card rounded-2xl p-6 flex flex-col items-center justify-center gap-4 animate-hidden delay-100 group">
+                        <div class="w-16 h-16 rounded-full bg-white/5 flex items-center justify-center group-hover:bg-purple/20 transition-colors">
+                            <i class="fa-solid fa-robot text-3xl text-purple"></i>
+                        </div>
+                        <span class="font-medium text-center text-sm">Machine<br/>Learning</span>
+                    </div>
+                    <!-- Skill 3 -->
+                    <div class="glass-card rounded-2xl p-6 flex flex-col items-center justify-center gap-4 animate-hidden delay-200 group">
+                        <div class="w-16 h-16 rounded-full bg-white/5 flex items-center justify-center group-hover:bg-blue/20 transition-colors">
+                            <i class="fa-solid fa-chart-pie text-3xl text-blue"></i>
+                        </div>
+                        <span class="font-medium text-center text-sm">Data<br/>Analysis</span>
+                    </div>
+                    <!-- Skill 4 -->
+                    <div class="glass-card rounded-2xl p-6 flex flex-col items-center justify-center gap-4 animate-hidden delay-300 group">
+                        <div class="w-16 h-16 rounded-full bg-white/5 flex items-center justify-center group-hover:bg-cyan/20 transition-colors">
+                            <i class="fa-solid fa-code text-3xl text-cyan"></i>
+                        </div>
+                        <span class="font-medium text-center text-sm">Web<br/>Development</span>
+                    </div>
+                    <!-- Skill 5 -->
+                    <div class="glass-card rounded-2xl p-6 flex flex-col items-center justify-center gap-4 animate-hidden delay-400 group">
+                        <div class="w-16 h-16 rounded-full bg-white/5 flex items-center justify-center group-hover:bg-purple/20 transition-colors">
+                            <i class="fa-solid fa-puzzle-piece text-3xl text-purple"></i>
+                        </div>
+                        <span class="font-medium text-center text-sm">Problem<br/>Solving</span>
+                    </div>
+                    <!-- Skill 6 -->
+                    <div class="glass-card rounded-2xl p-6 flex flex-col items-center justify-center gap-4 animate-hidden delay-400 group">
+                        <div class="w-16 h-16 rounded-full bg-white/5 flex items-center justify-center group-hover:bg-blue/20 transition-colors">
+                            <i class="fa-solid fa-comments text-3xl text-blue"></i>
+                        </div>
+                        <span class="font-medium text-center text-sm">Communication<br/>Skills</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience & Education (Two Columns) -->
+        <section id="experience" class="py-24 px-6 lg:px-8 relative">
+            <div class="max-w-7xl mx-auto grid lg:grid-cols-2 gap-16">
+                
+                <!-- Experience -->
+                <div>
+                    <div class="mb-12 animate-hidden">
+                        <h2 class="text-3xl font-bold font-display flex items-center gap-3">
+                            <i class="fa-solid fa-briefcase text-cyan"></i> Experience
+                        </h2>
+                    </div>
+                    
+                    <div class="space-y-8 relative before:absolute before:inset-0 before:ml-5 before:-translate-x-px md:before:mx-auto md:before:translate-x-0 before:h-full before:w-0.5 before:bg-gradient-to-b before:from-cyan before:to-purple">
+                        
+                        <!-- Item 1 -->
+                        <div class="relative flex items-center justify-between md:justify-normal md:odd:flex-row-reverse group animate-hidden">
+                            <div class="flex items-center justify-center w-10 h-10 rounded-full border-4 border-dark bg-cyan text-white shadow shrink-0 md:order-1 md:group-odd:-translate-x-1/2 md:group-even:translate-x-1/2 z-10">
+                                <i class="fa-solid fa-microchip text-xs"></i>
+                            </div>
+                            <div class="w-[calc(100%-4rem)] md:w-[calc(50%-2.5rem)] glass-card p-6 rounded-2xl ml-4 md:ml-0 md:group-odd:text-right md:group-odd:mr-4 md:group-even:ml-4 border-l-4 border-l-cyan">
+                                <h3 class="font-bold text-lg text-white mb-1">AI Coursework Projects</h3>
+                                <p class="text-secondary text-sm">Machine learning model development, data preprocessing, and performance evaluation. Academic AI projects covering supervised learning experience.</p>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+                <!-- Education -->
+                <div id="education">
+                    <div class="mb-12 animate-hidden delay-100">
+                        <h2 class="text-3xl font-bold font-display flex items-center gap-3">
+                            <i class="fa-solid fa-graduation-cap text-purple"></i> Education
+                        </h2>
+                    </div>
+
+                    <div class="space-y-6">
+                        <!-- Edu 1 -->
+                        <div class="glass-card p-6 rounded-2xl flex items-start gap-4 animate-hidden delay-200 border-l-4 border-l-purple hover:border-l-cyan transition-colors">
+                            <div class="mt-1 bg-white/10 p-3 rounded-xl text-purple"><i class="fa-solid fa-university"></i></div>
+                            <div>
+                                <span class="text-xs text-cyan font-semibold tracking-wider uppercase mb-1 block">Currently Studying</span>
+                                <h3 class="font-bold text-xl text-white mb-2">BS in Artificial Intelligence</h3>
+                                <p class="text-secondary text-sm">Focusing on advanced machine learning, neural networks, and modern AI engineering practices.</p>
+                            </div>
+                        </div>
+                        
+                        <!-- Edu 2 -->
+                        <div class="glass-card p-6 rounded-2xl flex items-start gap-4 animate-hidden delay-300 border-l-4 border-l-white/20 hover:border-l-cyan transition-colors">
+                            <div class="mt-1 bg-white/10 p-3 rounded-xl text-white/50"><i class="fa-solid fa-school"></i></div>
+                            <div>
+                                <h3 class="font-bold text-xl text-white mb-2">FSC Pre-Engineering</h3>
+                                <p class="text-secondary text-sm">Tameer-i-Nau Public School & College, Mansehra</p>
+                            </div>
+                        </div>
+
+                        <!-- Edu 3 -->
+                        <div class="glass-card p-6 rounded-2xl flex items-start gap-4 animate-hidden delay-400 border-l-4 border-l-white/20 hover:border-l-cyan transition-colors">
+                            <div class="mt-1 bg-white/10 p-3 rounded-xl text-white/50"><i class="fa-solid fa-book"></i></div>
+                            <div>
+                                <h3 class="font-bold text-xl text-white mb-2">Matriculation</h3>
+                                <p class="text-secondary text-sm">Tameer-i-Nau Public School & College, Mansehra</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Languages & Hobbies -->
+        <section class="py-24 px-6 lg:px-8 bg-black/20 relative">
+            <div class="max-w-7xl mx-auto grid md:grid-cols-2 gap-16">
+                <!-- Languages -->
+                <div class="animate-hidden">
+                    <h3 class="text-2xl font-bold font-display mb-8">Languages</h3>
+                    <div class="flex flex-wrap gap-4">
+                        <span class="px-5 py-2 glass-card rounded-full text-sm font-medium flex items-center gap-2 border border-white/10 hover:border-cyan/50"><i class="fa-solid fa-language text-cyan"></i> English</span>
+                        <span class="px-5 py-2 glass-card rounded-full text-sm font-medium flex items-center gap-2 border border-white/10 hover:border-purple/50"><i class="fa-solid fa-language text-purple"></i> Urdu</span>
+                        <span class="px-5 py-2 glass-card rounded-full text-sm font-medium flex items-center gap-2 border border-white/10 hover:border-blue/50"><i class="fa-solid fa-language text-blue"></i> Pashto</span>
+                        <span class="px-5 py-2 glass-card rounded-full text-sm font-medium flex items-center gap-2 border border-white/10 hover:border-green-400/50"><i class="fa-solid fa-language text-green-400"></i> Hindko</span>
+                    </div>
+                </div>
+
+                <!-- Hobbies -->
+                <div class="animate-hidden delay-200">
+                    <h3 class="text-2xl font-bold font-display mb-8">Hobbies</h3>
+                    <div class="flex gap-6">
+                        <div class="flex flex-col items-center gap-3">
+                            <div class="w-16 h-16 rounded-2xl glass-card flex items-center justify-center text-2xl text-cyan hover:scale-110 transition-transform">
+                                <i class="fa-solid fa-dumbbell"></i>
+                            </div>
+                            <span class="text-sm font-medium text-secondary">Gym</span>
+                        </div>
+                        <div class="flex flex-col items-center gap-3">
+                            <div class="w-16 h-16 rounded-2xl glass-card flex items-center justify-center text-2xl text-purple hover:scale-110 transition-transform">
+                                <i class="fa-solid fa-baseball-bat-ball"></i>
+                            </div>
+                            <span class="text-sm font-medium text-secondary">Cricket</span>
+                        </div>
+                        <div class="flex flex-col items-center gap-3">
+                            <div class="w-16 h-16 rounded-2xl glass-card flex items-center justify-center text-2xl text-blue hover:scale-110 transition-transform">
+                                <i class="fa-solid fa-book-open"></i>
+                            </div>
+                            <span class="text-sm font-medium text-secondary">Reading</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="py-24 px-6 lg:px-8 relative">
+            <div class="max-w-7xl mx-auto">
+                <div class="text-center mb-16 animate-hidden">
+                    <h2 class="text-3xl md:text-5xl font-bold font-display mb-4">Let's <span class="text-gradient">Connect</span></h2>
+                    <div class="w-20 h-1 bg-gradient-to-r from-cyan to-purple mx-auto rounded-full"></div>
+                    <p class="text-secondary mt-6 max-w-lg mx-auto">Have a project in mind or want to discuss AI? Feel free to reach out!</p>
+                </div>
+
+                <div class="grid lg:grid-cols-5 gap-12 glass-card rounded-3xl p-8 md:p-12 overflow-hidden relative animate-hidden delay-100">
+                    <!-- Info -->
+                    <div class="lg:col-span-2 space-y-8">
+                        <h3 class="text-2xl font-bold font-display text-white mb-6">Contact Info</h3>
+                        
+                        <div class="flex items-start gap-4">
+                            <div class="w-12 h-12 rounded-full bg-cyan/10 flex items-center justify-center text-cyan shrink-0">
+                                <i class="fa-solid fa-envelope"></i>
+                            </div>
+                            <div>
+                                <h4 class="text-sm text-secondary font-medium mb-1">Email</h4>
+                                <a href="mailto:habibullahmushtaq04@gmail.com" class="text-white hover:text-cyan transition-colors">habibullahmushtaq04@gmail.com</a>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start gap-4">
+                            <div class="w-12 h-12 rounded-full bg-purple/10 flex items-center justify-center text-purple shrink-0">
+                                <i class="fa-solid fa-phone"></i>
+                            </div>
+                            <div>
+                                <h4 class="text-sm text-secondary font-medium mb-1">Phone</h4>
+                                <a href="tel:03475889954" class="text-white hover:text-purple transition-colors">0347 5889954</a>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start gap-4">
+                            <div class="w-12 h-12 rounded-full bg-blue/10 flex items-center justify-center text-blue shrink-0">
+                                <i class="fa-solid fa-location-dot"></i>
+                            </div>
+                            <div>
+                                <h4 class="text-sm text-secondary font-medium mb-1">Location</h4>
+                                <p class="text-white">Mansehra, Pakistan</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Form -->
+                    <div class="lg:col-span-3">
+                        <form class="space-y-6" onsubmit="event.preventDefault(); alert('Message sending functionality would be implemented backend side.');">
+                            <div class="grid md:grid-cols-2 gap-6">
+                                <div class="space-y-2">
+                                    <label class="text-sm font-medium text-secondary">Full Name</label>
+                                    <input type="text" class="w-full bg-dark/50 border border-white/10 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-cyan transition-colors" placeholder="John Doe">
+                                </div>
+                                <div class="space-y-2">
+                                    <label class="text-sm font-medium text-secondary">Email Address</label>
+                                    <input type="email" class="w-full bg-dark/50 border border-white/10 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-cyan transition-colors" placeholder="john@example.com">
+                                </div>
+                            </div>
+                            <div class="space-y-2">
+                                <label class="text-sm font-medium text-secondary">Subject</label>
+                                <input type="text" class="w-full bg-dark/50 border border-white/10 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-cyan transition-colors" placeholder="Project Inquiry">
+                            </div>
+                            <div class="space-y-2">
+                                <label class="text-sm font-medium text-secondary">Message</label>
+                                <textarea rows="4" class="w-full bg-dark/50 border border-white/10 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-cyan transition-colors resize-none" placeholder="Hello, I would like to discuss..."></textarea>
+                            </div>
+                            <button type="submit" class="w-full py-4 rounded-xl bg-gradient-to-r from-cyan to-purple text-white font-bold text-lg hover:shadow-[0_0_20px_rgba(6,182,212,0.4)] transition-shadow">
+                                Send Message <i class="fa-solid fa-paper-plane ml-2"></i>
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="border-t border-white/10 bg-black/40 py-12 px-6 lg:px-8 mt-12">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-6">
+            <div class="text-center md:text-left">
+                <a href="#" class="text-2xl font-bold font-display text-white tracking-wider">
+                    H<span class="text-gradient">.M</span>
+                </a>
+                <p class="text-secondary text-sm mt-2">© 2026 Habibullah Mushtaq. All rights reserved.</p>
+            </div>
+            
+            <!-- Social Links -->
+            <div class="flex gap-4">
+                <a href="#" class="w-10 h-10 rounded-full glass-card flex items-center justify-center text-secondary hover:text-white hover:border-cyan transition-all">
+                    <i class="fa-brands fa-github text-xl"></i>
+                </a>
+                <a href="#" class="w-10 h-10 rounded-full glass-card flex items-center justify-center text-secondary hover:text-white hover:border-cyan transition-all">
+                    <i class="fa-brands fa-linkedin-in text-xl"></i>
+                </a>
+                <a href="#" class="w-10 h-10 rounded-full glass-card flex items-center justify-center text-secondary hover:text-white hover:border-cyan transition-all">
+                    <i class="fa-brands fa-twitter text-xl"></i>
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
